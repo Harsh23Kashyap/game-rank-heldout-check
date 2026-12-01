@@ -1,0 +1,79 @@
+{
+ "dev_slice": "sokoban",
+ "rows": [
+  {
+   "game": "sokoban",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 7.0,
+   "pred_fit": 5.385894406462965,
+   "pred_ctrl": 6.181615298218998,
+   "d": 0.7957208917560328
+  },
+  {
+   "game": "sokoban",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 4.0,
+   "pred_fit": 4.321191917096091,
+   "pred_ctrl": 4.032521699921091,
+   "d": 0.2886702171750004
+  },
+  {
+   "game": "sokoban",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 3.0,
+   "pred_fit": 1.3991435656208226,
+   "pred_ctrl": 1.7163795409866571,
+   "d": 0.3172359753658345
+  },
+  {
+   "game": "sokoban",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 7.0,
+   "pred_fit": 6.337881313508122,
+   "pred_ctrl": 6.794675124658804,
+   "d": 0.45679381115068196
+  },
+  {
+   "game": "sokoban",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 7.0,
+   "pred_fit": 6.510479512894537,
+   "pred_ctrl": 6.634744446287718,
+   "d": 0.12426493339318156
+  },
+  {
+   "game": "sokoban",
+   "model": "o1-2024-12-17",
+   "rank": 4.0,
+   "pred_fit": 5.135841634902394,
+   "pred_ctrl": 4.857999296993999,
+   "d": 0.2778423379083952
+  },
+  {
+   "game": "sokoban",
+   "model": "o3-2025-04-16",
+   "rank": 1.0,
+   "pred_fit": 2.9301054976667262,
+   "pred_ctrl": 2.2370436797070545,
+   "d": 0.6930618179596717
+  },
+  {
+   "game": "sokoban",
+   "model": "o4-mini-2025-04-16",
+   "rank": 2.0,
+   "pred_fit": 3.2270136638831417,
+   "pred_ctrl": 2.979730564825112,
+   "d": 0.2472830990580297
+  }
+ ],
+ "mean_d": 0.40010913547085347,
+ "ci": [
+  0.2593505009869076,
+  0.5615786947318566
+ ],
+ "sd_per_model": 0.23275513575239418,
+ "projected_half_width_8_models": 0.16129108014958307,
+ "margin": 0.5,
+ "resolves_margin": true,
+ "cohort_games": 5
+}

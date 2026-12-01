@@ -1,0 +1,7 @@
+{
+ "source": "results/extension/extension.json",
+ "n_cells": 40,
+ "mean_abs_error_fitted": 1.8528859669709008,
+ "mean_abs_error_control": 1.692320390515818,
+ "cells_fitted_lower_error": 13
+}

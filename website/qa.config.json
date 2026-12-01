@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-079-bench"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "choose Candy Crush", "actions": [{"click": "[data-game=candy_crush]"}], "expect": [{"text": ["#ev-game", "Candy Crush"]}]},
+    {"name": "choose held-out model o3", "actions": [{"select": ["#model", "o3-2025-04-16"]}], "expect": [{"text": ["#ev-model", "o3-2025-04-16"]}]},
+    {"name": "compare with another game", "actions": [{"click": "[data-compare=game]"}, {"select": ["#other", "ace_attorney"]}], "expect": [{"visible": "#other"}, {"text": ["#bench-compare h3", "Ace Attorney"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details:nth-of-type(3) summary"}], "expect": [{"visible": "details:nth-of-type(3) ul"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

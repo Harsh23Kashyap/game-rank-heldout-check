@@ -1,0 +1,9 @@
+{
+ "slug": "study-079",
+ "institution": "Carnegie Mellon University",
+ "area": "machine learning evaluation: game benchmarks for LLM agents",
+ "accent": "#6f0f1c",
+ "type_pairing": "American Typewriter headings and labels / Iowan Old Style text / Menlo ranks and figures",
+ "archetype": "tournament standings card: question, paper result and our finding beside one saved held-out cell's rank rail, then the paper half beside our half under setting-named headings, then a cell bench with game and model pickers, evidence sheet, compare picker and export, one five-game difference chart, then closed disclosures",
+ "signature": "rank rail: a 1 to 8 standings rail for one game and one held-out model, the true rank as a filled scorer-red peg, the fitted and control predictions as an outlined and a grey peg, each miss drawn as a span back to the true rank"
+}

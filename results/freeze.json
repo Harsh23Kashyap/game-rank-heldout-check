@@ -1,0 +1,13 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T21:59:39+0530",
+ "files": {
+  "PROTOCOL.md": "e97e6e61b2f4a991d22ed4edfd4d85f92b8289bc3f6718a6609f1b8da3e76295",
+  "environment/inputs.sha256": "e0e59e144a46dc4201baa666ba852443a20791e8ef9bfb68cafd348fab853701",
+  "environment/pyproject.toml": "0f9700c9b17d9c9252356d692fe3b9c7f0a731425c22e65e338e3d40c584119c",
+  "environment/uv.lock": "50460bf401d175714af1326e87eeef9e5b1c19c2e7cb0fe22f6fdb29b4a87326",
+  "scripts/run_extension.py": "d50cda7247cbb648ceae8795cbdaceed16cec969dc915cae8bfa92a49db6031b",
+  "src/fitlib.py": "f09d1bcb187c511ceb079020420734dbaab3480091609c94057f03b413bb2184",
+  "tests/test_fitlib.py": "253eef17938c9275207e450c307eada4d74194ab67503e9a3416f78e1a0020e9"
+ }
+}

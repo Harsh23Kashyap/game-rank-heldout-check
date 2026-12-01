@@ -1,0 +1,352 @@
+{
+ "game_ranks": {
+  "sokoban": [
+   7.0,
+   4.0,
+   3.0,
+   7.0,
+   7.0,
+   4.0,
+   1.0,
+   2.0
+  ],
+  "tetris": [
+   6.0,
+   5.0,
+   4.0,
+   8.0,
+   7.0,
+   2.0,
+   1.0,
+   3.0
+  ],
+  "ace_attorney": [
+   6.0,
+   3.0,
+   3.0,
+   7.0,
+   7.0,
+   1.0,
+   1.0,
+   5.0
+  ],
+  "super_mario_bros": [
+   7.0,
+   6.0,
+   3.0,
+   4.0,
+   2.0,
+   8.0,
+   1.0,
+   5.0
+  ],
+  "twenty_forty_eight": [
+   6.0,
+   5.0,
+   4.0,
+   8.0,
+   7.0,
+   1.0,
+   2.0,
+   3.0
+  ],
+  "candy_crush": [
+   8.0,
+   3.0,
+   4.0,
+   7.0,
+   6.0,
+   5.0,
+   1.0,
+   2.0
+  ]
+ },
+ "table3": {
+  "sokoban": {
+   "reported_r": 0.93,
+   "reported_re": 0.4758,
+   "gd_r": 0.9427033824633609,
+   "gd_re": 0.49571214002510583,
+   "gd_w": [
+    0.0,
+    0.3900879258840448,
+    0.8363848834918843,
+    0.007383083332566927,
+    4.147539356182138,
+    2.4333414800702915
+   ],
+   "nnls_r": 0.9427113485531482,
+   "nnls_re": 0.4954713632898542,
+   "nnls_w": [
+    0.0,
+    0.3961277806698273,
+    0.845537526168884,
+    0.0,
+    4.164023927978524,
+    2.444368733979667
+   ],
+   "match": true
+  },
+  "tetris": {
+   "reported_r": 0.825,
+   "reported_re": 0.814,
+   "gd_r": 0.7948864298848625,
+   "gd_re": 0.8695011127354257,
+   "gd_w": [
+    0.36083540757803456,
+    1.6991220481132923,
+    0.00043731058595261054,
+    0.6150720695977097,
+    2.6720460681238714,
+    2.337776217374687
+   ],
+   "nnls_r": 0.794890853949693,
+   "nnls_re": 0.8693920029824203,
+   "nnls_w": [
+    0.36879017531058905,
+    1.701656176272575,
+    0.0,
+    0.6179245367822281,
+    2.678462784152394,
+    2.346329524462869
+   ],
+   "match": true
+  },
+  "ace_attorney": {
+   "reported_r": 0.853,
+   "reported_re": 0.8,
+   "gd_r": 0.7721703774701705,
+   "gd_re": 0.959257024479817,
+   "gd_w": [
+    0.23393560205621036,
+    3.800673266631145,
+    0.0,
+    0.09514886565013247,
+    2.9868309683035505,
+    0.006270791230859067
+   ],
+   "nnls_r": 0.7721914452871734,
+   "nnls_re": 0.9591053080390954,
+   "nnls_w": [
+    0.2436041144665764,
+    3.80418605527401,
+    0.0,
+    0.10405732120093539,
+    2.9920159755844753,
+    0.0
+   ],
+   "match": false
+  },
+  "super_mario_bros": {
+   "reported_r": 0.295,
+   "reported_re": 1.377,
+   "gd_r": 0.3347301399865694,
+   "gd_re": 1.356916359746749,
+   "gd_w": [
+    2.9379503450168993,
+    0.3218632338470962,
+    2.47294934607681,
+    0.0,
+    0.015555480930691533,
+    0.0
+   ],
+   "nnls_r": 0.3347352606665889,
+   "nnls_re": 1.3568576521405902,
+   "nnls_w": [
+    2.9250000000000016,
+    0.32307692307692504,
+    2.4769230769230712,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "match": true
+  },
+  "twenty_forty_eight": {
+   "reported_r": 0.248,
+   "reported_re": 1.467,
+   "gd_r": 0.7120891358297166,
+   "gd_re": 1.0064979016827071,
+   "gd_w": [
+    0.8574498206250447,
+    1.47339153313268,
+    0.0,
+    2.0640298765056566,
+    1.688592296223943,
+    1.2202558793933678
+   ],
+   "nnls_r": 0.7120933271284048,
+   "nnls_re": 1.0064331974548812,
+   "nnls_w": [
+    0.8649851988826947,
+    1.4750801402104818,
+    0.0,
+    2.0669780929597144,
+    1.6932750980745206,
+    1.2269152040749396
+   ],
+   "match": false
+  },
+  "candy_crush": {
+   "reported_r": 0.864,
+   "reported_re": 0.73,
+   "gd_r": 0.8752350554381045,
+   "gd_re": 0.7008244053113317,
+   "gd_w": [
+    0.07891519396403984,
+    0.793739639576167,
+    4.469111749598973,
+    0.004468527157261774,
+    0.23284534321667547,
+    2.3405319490267598
+   ],
+   "nnls_r": 0.875270399519459,
+   "nnls_re": 0.7006992424721467,
+   "nnls_w": [
+    0.08347533756876926,
+    0.7957479553915862,
+    4.473661132991733,
+    0.0,
+    0.2364552375147116,
+    2.345735073979715
+   ],
+   "match": true
+  }
+ },
+ "released_deg2": {
+  "sokoban/Comb1_KnowPuzVisMathCode": {
+   "released": 0.2280051150466059,
+   "ours": 0.22798394203797331,
+   "match": true
+  },
+  "sokoban/Comb2_KnowVisMathCode": {
+   "released": 0.4076749962038037,
+   "ours": 0.38614672571364245,
+   "match": true
+  },
+  "sokoban/Comb3_LangPhyVisMathCode": {
+   "released": 0.22120023533469263,
+   "ours": 0.3773467317376141,
+   "match": false
+  },
+  "sokoban/Comb4_KnowMathCode": {
+   "released": 0.4145604509318579,
+   "ours": 0.3862043872877237,
+   "match": true
+  },
+  "tetris/Comb1_KnowPuzVisMathCode": {
+   "released": 0.8686494132737077,
+   "ours": 0.4392219446756002,
+   "match": false
+  },
+  "tetris/Comb2_KnowVisMathCode": {
+   "released": 0.8686494132737077,
+   "ours": 0.8270943818669517,
+   "match": true
+  },
+  "tetris/Comb3_LangPhyVisMathCode": {
+   "released": 0.8686494132737077,
+   "ours": 0.8168525359126229,
+   "match": false
+  },
+  "tetris/Comb4_KnowMathCode": {
+   "released": 1.0627607812443636,
+   "ours": 0.8318209394164956,
+   "match": false
+  },
+  "ace_attorney/Comb1_KnowPuzVisMathCode": {
+   "released": 0.5847614997470191,
+   "ours": 0.8372583743345761,
+   "match": false
+  },
+  "ace_attorney/Comb2_KnowVisMathCode": {
+   "released": 0.6715498641329366,
+   "ours": 1.010098823648465,
+   "match": false
+  },
+  "ace_attorney/Comb3_LangPhyVisMathCode": {
+   "released": 0.5847614997470191,
+   "ours": 0.911489468875192,
+   "match": false
+  },
+  "ace_attorney/Comb4_KnowMathCode": {
+   "released": 0.6715498641329366,
+   "ours": 1.0097585720920785,
+   "match": false
+  },
+  "super_mario_bros/Comb1_KnowPuzVisMathCode": {
+   "released": 1.3382222726153399,
+   "ours": 1.3687922175985376,
+   "match": true
+  },
+  "super_mario_bros/Comb2_KnowVisMathCode": {
+   "released": 1.3382222726153399,
+   "ours": 1.3687927604468975,
+   "match": true
+  },
+  "super_mario_bros/Comb3_LangPhyVisMathCode": {
+   "released": 1.3382222726153399,
+   "ours": 1.3588957295070712,
+   "match": true
+  },
+  "super_mario_bros/Comb4_KnowMathCode": {
+   "released": 1.3382222726153399,
+   "ours": 1.3687921202748097,
+   "match": true
+  },
+  "twenty_forty_eight/Comb1_KnowPuzVisMathCode": {
+   "released": 0.578658505935039,
+   "ours": 0.5787558028779308,
+   "match": true
+  },
+  "twenty_forty_eight/Comb2_KnowVisMathCode": {
+   "released": 0.9489335324053956,
+   "ours": 0.9467250346970887,
+   "match": true
+  },
+  "twenty_forty_eight/Comb3_LangPhyVisMathCode": {
+   "released": 0.9272980849521288,
+   "ours": 0.9221209703410902,
+   "match": true
+  },
+  "twenty_forty_eight/Comb4_KnowMathCode": {
+   "released": 0.9699435798947569,
+   "ours": 0.9613914814755682,
+   "match": true
+  },
+  "candy_crush/Comb1_KnowPuzVisMathCode": {
+   "released": 1.4077686830766998,
+   "ours": 0.5840634483688382,
+   "match": false
+  },
+  "candy_crush/Comb2_KnowVisMathCode": {
+   "released": 1.4077686830766998,
+   "ours": 0.6613994970641126,
+   "match": false
+  },
+  "candy_crush/Comb3_LangPhyVisMathCode": {
+   "released": 1.4077686830766998,
+   "ours": 0.5411415952619235,
+   "match": false
+  },
+  "candy_crush/Comb4_KnowMathCode": {
+   "released": 1.4077686830766998,
+   "ours": 0.6613805622885388,
+   "match": false
+  }
+ },
+ "summary": {
+  "table3_matches": 4,
+  "released_deg2_matches": 12,
+  "released_deg2_total": 24,
+  "ordering_ok": true,
+  "gd_r_order_low_to_high": [
+   "super_mario_bros",
+   "twenty_forty_eight",
+   "ace_attorney",
+   "tetris",
+   "candy_crush",
+   "sokoban"
+  ]
+ }
+}

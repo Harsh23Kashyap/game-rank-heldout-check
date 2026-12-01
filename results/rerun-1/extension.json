@@ -1,0 +1,358 @@
+{
+ "cohort": [
+  "tetris",
+  "ace_attorney",
+  "super_mario_bros",
+  "twenty_forty_eight",
+  "candy_crush"
+ ],
+ "n_cells": 40,
+ "n_models": 8,
+ "margin": 0.5,
+ "mean_d": 0.16056557645508307,
+ "ci95": [
+  0.04007078783023255,
+  0.2824005256163018
+ ],
+ "per_model_d": [
+  0.37666828370200633,
+  0.023448716114856973,
+  0.18605934375191158,
+  -0.11259409819054937,
+  0.42851368325418643,
+  0.23722077651983628,
+  -0.004369663488838693,
+  0.1495775699772551
+ ],
+ "per_game_d": {
+  "tetris": 0.18829742647026615,
+  "ace_attorney": -0.1719276718790652,
+  "super_mario_bros": 0.19019270463850496,
+  "twenty_forty_eight": 0.29934222695371915,
+  "candy_crush": 0.29692319609199036
+ },
+ "decision": "tie",
+ "rows": [
+  {
+   "game": "tetris",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 6.0,
+   "pred_fit": 5.871355891460553,
+   "pred_ctrl": 6.326678184460132,
+   "d": -0.19803407592068467
+  },
+  {
+   "game": "tetris",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 5.0,
+   "pred_fit": 3.9459481674003944,
+   "pred_ctrl": 4.017816015096804,
+   "d": 0.07186784769640919
+  },
+  {
+   "game": "tetris",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 4.0,
+   "pred_fit": 1.438644165011177,
+   "pred_ctrl": 1.6969592983354076,
+   "d": 0.2583151333242304
+  },
+  {
+   "game": "tetris",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 8.0,
+   "pred_fit": 5.590552340038136,
+   "pred_ctrl": 6.082663907440503,
+   "d": 0.4921115674023673
+  },
+  {
+   "game": "tetris",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 7.0,
+   "pred_fit": 6.4634012442104085,
+   "pred_ctrl": 6.404572362961276,
+   "d": -0.058828881249132436
+  },
+  {
+   "game": "tetris",
+   "model": "o1-2024-12-17",
+   "rank": 2.0,
+   "pred_fit": 5.7497090409282015,
+   "pred_ctrl": 5.209334002793842,
+   "d": 0.5403750381343597
+  },
+  {
+   "game": "tetris",
+   "model": "o3-2025-04-16",
+   "rank": 1.0,
+   "pred_fit": 2.9563199475459427,
+   "pred_ctrl": 2.9451730623123953,
+   "d": 0.011146885233547454
+  },
+  {
+   "game": "tetris",
+   "model": "o4-mini-2025-04-16",
+   "rank": 3.0,
+   "pred_fit": 3.5649295431674783,
+   "pred_ctrl": 3.175503646026446,
+   "d": 0.38942589714103226
+  },
+  {
+   "game": "ace_attorney",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 6.0,
+   "pred_fit": 5.7735193221619125,
+   "pred_ctrl": 5.640816466630814,
+   "d": -0.1327028555310985
+  },
+  {
+   "game": "ace_attorney",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 3.0,
+   "pred_fit": 3.763177584409003,
+   "pred_ctrl": 3.9188398044547443,
+   "d": -0.15566222004574115
+  },
+  {
+   "game": "ace_attorney",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 3.0,
+   "pred_fit": 1.4741728841753259,
+   "pred_ctrl": 1.5668744983540195,
+   "d": 0.0927016141786936
+  },
+  {
+   "game": "ace_attorney",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 7.0,
+   "pred_fit": 5.614683390789754,
+   "pred_ctrl": 5.733308249459128,
+   "d": 0.11862485866937433
+  },
+  {
+   "game": "ace_attorney",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 7.0,
+   "pred_fit": 5.674880351643267,
+   "pred_ctrl": 5.6317520424409695,
+   "d": -0.04312830920229782
+  },
+  {
+   "game": "ace_attorney",
+   "model": "o1-2024-12-17",
+   "rank": 1.0,
+   "pred_fit": 4.7546140294566674,
+   "pred_ctrl": 4.898621474768465,
+   "d": -0.14400744531179743
+  },
+  {
+   "game": "ace_attorney",
+   "model": "o3-2025-04-16",
+   "rank": 1.0,
+   "pred_fit": 2.106655725724324,
+   "pred_ctrl": 2.6574001419870705,
+   "d": -0.5507444162627464
+  },
+  {
+   "game": "ace_attorney",
+   "model": "o4-mini-2025-04-16",
+   "rank": 5.0,
+   "pred_fit": 3.1187952873767895,
+   "pred_ctrl": 2.558292685849881,
+   "d": -0.5605026015269083
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 7.0,
+   "pred_fit": 4.192224130674642,
+   "pred_ctrl": 4.519341883960135,
+   "d": 0.327117753285493
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 6.0,
+   "pred_fit": 3.973516197682664,
+   "pred_ctrl": 4.129481864515073,
+   "d": 0.15596566683240898
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 3.0,
+   "pred_fit": 3.563927719058984,
+   "pred_ctrl": 3.9762043962394733,
+   "d": -0.4122766771804893
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 4.0,
+   "pred_fit": 6.397915394671019,
+   "pred_ctrl": 5.871833944752765,
+   "d": 0.5260814499182533
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 2.0,
+   "pred_fit": 6.981915233623287,
+   "pred_ctrl": 6.605927228243164,
+   "d": 0.37598800538012256
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "o1-2024-12-17",
+   "rank": 8.0,
+   "pred_fit": 3.934001471788262,
+   "pred_ctrl": 4.106583414944544,
+   "d": 0.17258194315628206
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "o3-2025-04-16",
+   "rank": 1.0,
+   "pred_fit": 4.6521739130434785,
+   "pred_ctrl": 4.941810210614157,
+   "d": -0.2896362975706781
+  },
+  {
+   "game": "super_mario_bros",
+   "model": "o4-mini-2025-04-16",
+   "rank": 5.0,
+   "pred_fit": 3.101799672786766,
+   "pred_ctrl": 3.7675194660734133,
+   "d": 0.6657197932866472
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 6.0,
+   "pred_fit": 5.694444010082228,
+   "pred_ctrl": 6.102561755586321,
+   "d": 0.20299423433145058
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 5.0,
+   "pred_fit": 4.047398662609778,
+   "pred_ctrl": 4.057281683234517,
+   "d": 0.00988302062473867
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 4.0,
+   "pred_fit": 1.1737838296018086,
+   "pred_ctrl": 1.6713738992869354,
+   "d": 0.49759006968512676
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 8.0,
+   "pred_fit": 5.045196429409584,
+   "pred_ctrl": 5.774533596714011,
+   "d": 0.7293371673044264
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 7.0,
+   "pred_fit": 6.316803588263436,
+   "pred_ctrl": 6.118845782643708,
+   "d": -0.19795780561972798
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "o1-2024-12-17",
+   "rank": 1.0,
+   "pred_fit": 5.869395431589599,
+   "pred_ctrl": 5.323727237928583,
+   "d": 0.5456681936610153
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "o3-2025-04-16",
+   "rank": 2.0,
+   "pred_fit": 2.8555363765477098,
+   "pred_ctrl": 2.800757264382419,
+   "d": 0.054779112165290744
+  },
+  {
+   "game": "twenty_forty_eight",
+   "model": "o4-mini-2025-04-16",
+   "rank": 3.0,
+   "pred_fit": 3.892080456773686,
+   "pred_ctrl": 3.3396366332962533,
+   "d": 0.5524438234774327
+  },
+  {
+   "game": "candy_crush",
+   "model": "claude-3-5-sonnet-20241022",
+   "rank": 8.0,
+   "pred_fit": 4.1926712047310195,
+   "pred_ctrl": 5.876637567075891,
+   "d": 1.6839663623448713
+  },
+  {
+   "game": "candy_crush",
+   "model": "claude-3-7-sonnet-20250219 (thinking)",
+   "rank": 3.0,
+   "pred_fit": 4.316575318751063,
+   "pred_ctrl": 4.281386053284594,
+   "d": 0.035189265466469166
+  },
+  {
+   "game": "candy_crush",
+   "model": "gemini-2.5-pro-preview-05-06",
+   "rank": 4.0,
+   "pred_fit": 1.2258037982531327,
+   "pred_ctrl": 1.7197703770051294,
+   "d": 0.49396657875199645
+  },
+  {
+   "game": "candy_crush",
+   "model": "llama-4-maverick-17b-128e-instruct-fp8",
+   "rank": 7.0,
+   "pred_fit": 7.462209629208289,
+   "pred_ctrl": 6.814203743768222,
+   "d": 0.2764133729765108
+  },
+  {
+   "game": "candy_crush",
+   "model": "gpt-4o-2024-11-20",
+   "rank": 6.0,
+   "pred_fit": 6.411531853773306,
+   "pred_ctrl": 7.050575354035018,
+   "d": -0.6390435002617112
+  },
+  {
+   "game": "candy_crush",
+   "model": "o1-2024-12-17",
+   "rank": 5.0,
+   "pred_fit": 5.274929234731273,
+   "pred_ctrl": 4.796556918228049,
+   "d": 0.07148615295932181
+  },
+  {
+   "game": "candy_crush",
+   "model": "o3-2025-04-16",
+   "rank": 1.0,
+   "pred_fit": 3.4286516853932576,
+   "pred_ctrl": 2.6760452864028648,
+   "d": 0.7526063989903928
+  },
+  {
+   "game": "candy_crush",
+   "model": "o4-mini-2025-04-16",
+   "rank": 2.0,
+   "pred_fit": 2.976786600590506,
+   "pred_ctrl": 3.275985663082434,
+   "d": -0.2991990624919283
+  }
+ ],
+ "models_same_sign_as_mean": 6
+}

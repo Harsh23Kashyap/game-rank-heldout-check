@@ -1,0 +1,153 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/extension.json": "54046756ee5d1c64ce4726eee16518d728d7ba786a3155a50888c898a29452b3",
+  "cache/repos/GamingAgent-996d848/eval/perf/model_perf_rank.json": "4a53f11f40667e88b6155d8da77e7fe51bbd6258b49bc384b61afd310fbfe77e",
+  "cache/repos/GamingAgent-996d848/eval/perf/other_task_rank.json": "fb81ab26d8f067ded4947260e75f7833db39c4291cfab20182a31f10b991ede0"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input hash eval/perf/model_perf_rank.json",
+   "ok": true,
+   "detail": "4a53f11f40667e88b6155d8da77e7fe51bbd6258b49bc384b61afd310fbfe77e"
+  },
+  {
+   "name": "input hash eval/perf/other_task_rank.json",
+   "ok": true,
+   "detail": "fb81ab26d8f067ded4947260e75f7833db39c4291cfab20182a31f10b991ede0"
+  },
+  {
+   "name": "36 benchmark-row combinations",
+   "ok": true,
+   "detail": "36"
+  },
+  {
+   "name": "cohort equals protocol",
+   "ok": true,
+   "detail": "['tetris', 'ace_attorney', 'super_mario_bros', 'twenty_forty_eight', 'candy_crush']"
+  },
+  {
+   "name": "40 cells, 8 models, no sokoban",
+   "ok": true,
+   "detail": "n_cells=40 rows=40"
+  },
+  {
+   "name": "cell membership and order",
+   "ok": true,
+   "detail": "order game-major, models in release order"
+  },
+  {
+   "name": "game ranks recomputed from released scores",
+   "ok": true,
+   "detail": "max abs diff 0.0"
+  },
+  {
+   "name": "fitted predictions recomputed (NNLS, offset plus 5 weights)",
+   "ok": true,
+   "detail": "max abs diff 0"
+  },
+  {
+   "name": "control predictions recomputed (NNLS, offset plus mean rank)",
+   "ok": true,
+   "detail": "max abs diff 0"
+  },
+  {
+   "name": "d per cell equals |fit-rank|-|ctrl-rank|",
+   "ok": true,
+   "detail": "max abs diff 0"
+  },
+  {
+   "name": "per-model d values (5 games averaged first), as a set",
+   "ok": true,
+   "detail": "positions not in release model order: [3, 4]"
+  },
+  {
+   "name": "per-game d (8 cells each)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint mean d",
+   "ok": true,
+   "detail": "recomputed 0.1605655764550831"
+  },
+  {
+   "name": "95% percentile bootstrap, 10000 resamples, seed 0",
+   "ok": true,
+   "detail": "recomputed [0.04007078783023255, 0.2824005256163018] on the reported order; [0.03675283973222941, 0.28265455824011676] on the release model order"
+  },
+  {
+   "name": "models with d of the same sign as mean",
+   "ok": true,
+   "detail": "6 of 8"
+  },
+  {
+   "name": "decision unchanged under release model order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "decision rule",
+   "ok": true,
+   "detail": "recomputed tie"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap two rows (reorder)",
+   "rejected": true
+  },
+  {
+   "name": "change one fitted prediction by 0.01 (score change)",
+   "rejected": true
+  },
+  {
+   "name": "replace one held-out model (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "flip the decision label",
+   "rejected": true
+  },
+  {
+   "name": "change one game rank by 1",
+   "rejected": true
+  },
+  {
+   "name": "shift mean d by 1e-6",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.1605655764550831,
+  "ci95": [
+   0.04007078783023255,
+   0.2824005256163018
+  ],
+  "ci95_release_model_order": [
+   0.03675283973222941,
+   0.28265455824011676
+  ],
+  "decision": "tie",
+  "models_same_sign_as_mean": 6,
+  "per_model_d": [
+   0.37666828370200633,
+   0.023448716114856973,
+   0.18605934375191158,
+   0.42851368325418643,
+   -0.11259409819054937,
+   0.23722077651983628,
+   -0.004369663488838693,
+   0.1495775699772551
+  ],
+  "per_game_d": {
+   "tetris": 0.18829742647026615,
+   "ace_attorney": -0.1719276718790652,
+   "super_mario_bros": 0.19019270463850496,
+   "twenty_forty_eight": 0.29934222695371915,
+   "candy_crush": 0.29692319609199036
+  }
+ }
+}

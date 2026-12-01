@@ -1,0 +1,188 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Held out one model at a time, the Table 3 fit missed the true game rank by 0.161 rank more than an unweighted average of the same category ranks (95% interval 0.040 to 0.282, 8 models, 40 cells).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/mean_d",
+    "results/extension/extension.json#/ci95",
+    "results/extension-validation.json#/checks"
+   ],
+   "display_values": [
+    "0.161",
+    "95%",
+    "0.040",
+    "0.282",
+    "8",
+    "40"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The interval sits inside the preregistered equivalence margin of 0.5 rank, so the sealed decision is a tie; the useful target was missed.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/decision",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.5"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "6 of 8 held-out models had a difference with the same sign as the mean.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/models_same_sign_as_mean"
+   ],
+   "display_values": [
+    "6",
+    "8"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Mean absolute held-out rank error over 40 cells: fitted 1.853, control 1.692; the fitted model was closer in 13 of 40 cells.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/arm-errors.json#/mean_abs_error_fitted",
+    "results/arm-errors.json#/mean_abs_error_control",
+    "results/arm-errors.json#/cells_fitted_lower_error"
+   ],
+   "display_values": [
+    "40",
+    "1.853",
+    "1.692",
+    "13"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Per game mean difference: Tetris 0.188, Ace Attorney minus 0.172, Super Mario Bros 0.190, 2048 0.299, Candy Crush 0.297.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/per_game_d"
+   ],
+   "display_values": [
+    "0.188",
+    "0.172",
+    "0.190",
+    "2048",
+    "0.299",
+    "0.297"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "On the Sokoban development slice, excluded from the primary result, the difference was 0.40 rank (95% interval 0.26 to 0.56, 8 models).",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/power-dev.json#/mean_d",
+    "results/power-dev.json#/ci"
+   ],
+   "display_values": [
+    "0.40",
+    "95%",
+    "0.26",
+    "0.56",
+    "8"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Our recomputed fit matched Table 3 within tolerance on 4 of 6 games and matched 12 of 24 released degree 2 values, below the pass threshold of 20.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline-intcast/baseline.json#/summary",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "4",
+    "6",
+    "12",
+    "24",
+    "2",
+    "20"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Misses: Ace Attorney r 0.772 against 0.853 reported, and 2048 r 0.712 against 0.248 reported.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline-intcast/baseline.json#/table3"
+   ],
+   "display_values": [
+    "0.772",
+    "0.853",
+    "2048",
+    "0.712",
+    "0.248"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator recomputed every cell and rejected 6 of 6 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "6"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun from the sealed files matched with 0 differences at 1e-9.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "0",
+    "1e-9"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The interval depends on the unlabelled order of the per-model list; in release model order it is 0.037 to 0.283, and the decision is a tie under both orders.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks"
+   ],
+   "display_values": [
+    "0.037",
+    "0.283"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The test differs in setup from the paper, which scores the fit on the same 8 models it was fitted on and makes no out-of-sample claim.",
+   "label": "released-output replay",
+   "evidence": [
+    "SOURCES.md",
+    "GAP.md"
+   ],
+   "display_values": [
+    "8"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The study covers the Table 3 category set, 5 benchmark categories, degree 1 fits, 8 models and 5 games; no game was rerun and no model API was called.",
+   "label": "actual local execution",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/extension/extension.json#/cohort"
+   ],
+   "display_values": [
+    "3",
+    "5",
+    "1",
+    "8"
+   ]
+  }
+ ]
+}

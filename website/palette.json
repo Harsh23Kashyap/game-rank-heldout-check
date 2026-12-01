@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {"name": "light body text on paper", "fg": "#22201c", "bg": "#f6f4ee", "kind": "text"},
+  {"name": "light muted text on paper", "fg": "#5a554c", "bg": "#f6f4ee", "kind": "text"},
+  {"name": "light scorer red on paper", "fg": "#6f0f1c", "bg": "#f6f4ee", "kind": "text"},
+  {"name": "light body text on card", "fg": "#22201c", "bg": "#fdfcf8", "kind": "text"},
+  {"name": "light scorer red on card", "fg": "#6f0f1c", "bg": "#fdfcf8", "kind": "text"},
+  {"name": "light control peg on card", "fg": "#6b675f", "bg": "#fdfcf8", "kind": "ui"},
+  {"name": "light rail line on card", "fg": "#8a847a", "bg": "#fdfcf8", "kind": "ui"},
+  {"name": "light button text on red", "fg": "#fdfcf8", "bg": "#6f0f1c", "kind": "text"},
+  {"name": "dark body text on slate", "fg": "#ece8df", "bg": "#1c1b19", "kind": "text"},
+  {"name": "dark muted text on slate", "fg": "#b5afa3", "bg": "#1c1b19", "kind": "text"},
+  {"name": "dark scorer red on slate", "fg": "#e8919b", "bg": "#1c1b19", "kind": "text"},
+  {"name": "dark body text on card", "fg": "#ece8df", "bg": "#252421", "kind": "text"},
+  {"name": "dark scorer red on card", "fg": "#e8919b", "bg": "#252421", "kind": "text"},
+  {"name": "dark control peg on card", "fg": "#a39d91", "bg": "#252421", "kind": "ui"},
+  {"name": "dark rail line on card", "fg": "#8d877c", "bg": "#252421", "kind": "ui"},
+  {"name": "dark button text on red", "fg": "#1c1b19", "bg": "#e8919b", "kind": "text"}
+ ]
+}

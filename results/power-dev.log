@@ -1,0 +1,13 @@
+{
+ "dev_slice": "sokoban",
+ "mean_d": 0.40010913547085347,
+ "ci": [
+  0.2593505009869076,
+  0.5615786947318566
+ ],
+ "sd_per_model": 0.23275513575239418,
+ "projected_half_width_8_models": 0.16129108014958307,
+ "margin": 0.5,
+ "resolves_margin": true,
+ "cohort_games": 5
+}

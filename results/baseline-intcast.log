@@ -1,0 +1,20 @@
+{
+ "table3_matches": 4,
+ "released_deg2_matches": 12,
+ "released_deg2_total": 24,
+ "ordering_ok": true,
+ "gd_r_order_low_to_high": [
+  "super_mario_bros",
+  "twenty_forty_eight",
+  "ace_attorney",
+  "tetris",
+  "candy_crush",
+  "sokoban"
+ ]
+}
+sokoban              rep r 0.930 RE 0.476 | GD r 0.943 RE 0.496 | NNLS r 0.943 RE 0.495
+tetris               rep r 0.825 RE 0.814 | GD r 0.795 RE 0.870 | NNLS r 0.795 RE 0.869
+ace_attorney         rep r 0.853 RE 0.800 | GD r 0.772 RE 0.959 | NNLS r 0.772 RE 0.959
+super_mario_bros     rep r 0.295 RE 1.377 | GD r 0.335 RE 1.357 | NNLS r 0.335 RE 1.357
+twenty_forty_eight   rep r 0.248 RE 1.467 | GD r 0.712 RE 1.006 | NNLS r 0.712 RE 1.006
+candy_crush          rep r 0.864 RE 0.730 | GD r 0.875 RE 0.701 | NNLS r 0.875 RE 0.701
