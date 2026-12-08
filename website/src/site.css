@@ -1,4 +1,5 @@
 :root {
+  --focus-ring: var(--ink);
   --paper: #f6f4ee; --card: #fdfcf8; --ink: #22201c; --muted: #5a554c; --red: #6f0f1c; --on-red: #fdfcf8;
   --ctrl: #6b675f; --line: #8a847a; --hair: rgba(34, 32, 28, 0.1); --band: rgba(34, 32, 28, 0.06);
   --display: "American Typewriter", "Courier New", serif;
