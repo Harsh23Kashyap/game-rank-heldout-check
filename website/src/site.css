@@ -37,6 +37,10 @@ p { margin: 0 0 16px; max-width: 68ch; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 32px; align-items: start; margin: 8px 0 48px; }
 .saved { margin: 24px 0 0; }
 .saved figcaption { margin-bottom: 8px; }
+.opening-result { border-left: 2px solid var(--ink); padding: 0 0 0 24px; margin: 24px 0; }
+.opening-result h2 { margin-bottom: 16px; }
+.opening-result p:last-child { margin-bottom: 0; }
+.opening-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
 .label { display: block; color: var(--muted); font-size: 0.9375rem; }
 .halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .half h2 { min-height: 0; }

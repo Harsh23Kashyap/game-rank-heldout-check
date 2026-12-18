@@ -94,11 +94,15 @@ function render(data: Data): void {
   app.innerHTML = `
   <section class="hero" aria-labelledby="q">
     <div class="hero-text">
-      <h1 id="q">Do the lmgame-Bench game weights predict a model they were not fitted on?</h1>
-      <p class="lede">lmgame-Bench ranks 8 language models in a set of video games and asks which ordinary benchmark skills those game rankings reflect.</p>
-      <h2 class="small">What the paper showed (in-sample fit on 8 models)</h2>
-      <p>For each game, Table 3 fits the models' game rank as an offset plus non-negative weights on their ranks in 5 benchmark categories: language, physics, visual, math and coding. The paper reads each game's weights as the blend of capabilities that game probes, and scores the fit on the same 8 models it was fitted on.</p>
-      <p>Our study repeats that fit with one model held out at a time and compares it with an unweighted average of the same category ranks. Its result is set out under <a href="#study">Our study</a>.</p>
+      <h1 id="q">Do game weights predict a held-out model?</h1>
+      <p class="lede">lmgame-Bench fits game rankings from benchmark skills. We leave one model out, then compare its predicted rank with an unweighted control.</p>
+      <div class="opening-result" aria-labelledby="opening-result-title">
+        <h2 id="opening-result-title">The held-out check: no useful gain</h2>
+        <p>${claim(data, "C1")}</p>
+        <p class="note">${claim(data, "C2")}</p>
+      </div>
+      <p class="note">A different test from the paper's in-sample fit. Some released baseline values did not reproduce; <a href="#paper">see the mismatches</a>.</p>
+      <p class="opening-actions"><a class="button" href="#bench">Compare the predictions</a><a href="#study">Read the full result</a></p>
     </div>
     <figure class="card saved" aria-labelledby="saved-cap">
       <figcaption id="saved-cap"><span class="label">One saved held-out cell</span> ${esc(gameName(saved.game))}, held-out model <span class="mono">${esc(saved.model)}</span></figcaption>
@@ -111,6 +115,7 @@ function render(data: Data): void {
   <div class="halves">
     <section class="card half" aria-labelledby="paper">
       <h2 id="paper">The paper: in-sample fit on 8 models</h2>
+      <p>For each game, Table 3 fits the models' game rank as an offset plus non-negative weights on their ranks in 5 benchmark categories: language, physics, visual, math and coding. The paper reads each game's weights as the blend of capabilities that game probes, and scores the fit on the same 8 models it was fitted on.</p>
       <p>The paper builds a design matrix per combination of benchmark rows, scales ranks by the number of models, fits the weights by projected gradient descent and reports the mean Pearson r between fitted and observed game ranks.</p>
       <p>${claim(data, "C12")}</p>
       <h3>Our replay of Table 3 on the released files</h3>
