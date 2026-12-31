@@ -1,5 +1,7 @@
 # Held-out check of the lmgame-Bench Table 3 fit
 
+[Study website](https://harsh23kashyap.github.io/game-rank-heldout-check/)
+
 This project tests one analysis in "lmgame-Bench: How Good are LLMs at Playing Games?" (arXiv 2505.15146v2, Section 3.2, Table 3). For each game the paper fits a model's game rank as an offset plus non-negative weights on 5 benchmark category ranks (language, physics, visual, math, coding) and reports the in-sample fit on 8 models.
 
 ## Question
