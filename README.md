@@ -54,4 +54,4 @@ The validator looks for the clone at `../../cache/repos/GamingAgent-996d848` rel
 
 Our code is MIT (LICENSE). Inputs come from GamingAgent (MIT, Copyright (c) 2025 LM Games). See DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md.
 
-This is an independent study by Harsh Kashyap, written with AI assistance. It is not affiliated with or endorsed by the paper's authors or their institutions.
+This is an independent study by Harsh Kashyap. It is not affiliated with or endorsed by the paper's authors or their institutions.
