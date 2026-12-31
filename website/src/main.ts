@@ -96,19 +96,18 @@ function render(data: Data): void {
     <div class="hero-text">
       <h1 id="q">Do game weights predict a held-out model?</h1>
       <p class="lede">lmgame-Bench fits game rankings from benchmark skills. We leave one model out, then compare its predicted rank with an unweighted control.</p>
-      <div class="opening-result" aria-labelledby="opening-result-title">
+      <section class="opening-result" aria-labelledby="opening-result-title">
         <h2 id="opening-result-title">The held-out check: no useful gain</h2>
         <p>${claim(data, "C1")}</p>
         <p class="note">${claim(data, "C2")}</p>
-      </div>
-      <p class="note">A different test from the paper's in-sample fit. Some released baseline values did not reproduce; <a href="#paper">see the mismatches</a>.</p>
+      </section>
+      <p class="note">The paper fits rankings to all eight models. This study holds each model out in turn. <a href="#paper">See which released baseline values differed in our replay</a>.</p>
       <p class="opening-actions"><a class="button" href="#bench">Compare the predictions</a><a href="#study">Read the full result</a></p>
     </div>
     <figure class="card saved" aria-labelledby="saved-cap">
       <figcaption id="saved-cap"><span class="label">One saved held-out cell</span> ${esc(gameName(saved.game))}, held-out model <span class="mono">${esc(saved.model)}</span></figcaption>
       ${rail(saved, gameName(saved.game), "saved")}
       <p class="note">Filled peg: the model's true game rank. Outlined peg: the Table 3 design fitted without this model. Grey peg: the control. Each line is the miss.</p>
-      <p><a class="button" href="#bench">Inspect any cell</a></p>
     </figure>
   </section>
 

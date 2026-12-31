@@ -104,6 +104,6 @@ main { min-height: 100vh; }
 .controls { grid-template-columns: minmax(0, 1fr); }
 .controls > * { min-width: 0; }
 .field { max-width: 100%; }
-select { width: 100%; max-width: 28rem; }
+select { width: 100%; max-width: 28rem; overflow: hidden; text-overflow: ellipsis; }
 .seg label { flex: 1 1 auto; min-width: min(100%, 9rem); }
 .seg span { width: 100%; }
