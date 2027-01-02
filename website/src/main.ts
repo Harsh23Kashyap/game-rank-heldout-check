@@ -65,7 +65,21 @@ function chart(data: Data): string {
     <text class="axis" x="${x(-data.margin)}" y="${h - 8}" text-anchor="middle">minus 0.5</text><text class="axis" x="${zero}" y="${h - 8}" text-anchor="middle">0</text><text class="axis" x="${x(data.margin)}" y="${h - 8}" text-anchor="middle">0.5</text>
     <text class="axis" x="${x(-data.margin)}" y="12">fitted closer</text><text class="axis" x="${x(data.margin)}" y="12" text-anchor="end">control closer</text>
     ${rows}
-  </svg>`;
+  </svg>
+  <div class="phone-ranks">
+    <p>Fitted closer ← 0 → Control closer</p>
+    ${data.games.map((game) => {
+      const difference = data.per_game_d[game.id];
+      const percent = Math.abs(difference) / (2 * data.margin) * 100;
+      const start = difference < 0 ? 50 - percent : 50;
+      const label = `${difference < 0 ? "−" : difference > 0 ? "+" : ""}${f2(Math.abs(difference))} rank`;
+      return `<div class="phone-rank-row">
+        <span>${esc(game.name)}</span><strong>${label}</strong>
+        <div class="phone-rank-track" aria-hidden="true"><i style="left:${start}%;width:${percent}%"></i></div>
+      </div>`;
+    }).join("")}
+    <p>Scale: −${data.margin} to +${data.margin} rank.</p>
+  </div>`;
 }
 
 function evidence(r: Row, gameName: string): string {
