@@ -152,6 +152,7 @@ function render(data: Data): void {
       </div></fieldset>
       <label class="field" id="other-wrap">Other game<select id="other">${data.games.map((g) => `<option value="${g.id}">${esc(g.name)}</option>`).join("")}</select></label>
     </div>
+    <p id="bench-status" class="note" role="status" aria-atomic="true"></p>
     <div class="bench-body">
       <div id="bench-rail"></div>
       <div><h3>Evidence for this cell</h3><div id="bench-ev"></div></div>
@@ -200,7 +201,7 @@ function render(data: Data): void {
   const playBtn = app.querySelector<HTMLButtonElement>("#play")!;
   const playState = app.querySelector<HTMLElement>("#playstate")!;
 
-  const update = () => {
+  const update = (announce = false) => {
     const r = row(prefs.game, prefs.model);
     app.querySelectorAll<HTMLInputElement>("input[name=game]").forEach((i) => (i.checked = i.value === prefs.game));
     app.querySelectorAll<HTMLInputElement>("input[name=compare]").forEach((i) => (i.checked = i.value === prefs.compare));
@@ -216,13 +217,18 @@ function render(data: Data): void {
     } else {
       cmp.innerHTML = `<h3>Fitted against control in this cell</h3><p>The fitted weights miss by ${f2(Math.abs(r.pred_fit - r.rank))} rank and the unweighted control by ${f2(Math.abs(r.pred_ctrl - r.rank))}, so ${closer(r) === "fitted" ? "the fitted weights are closer here" : closer(r) === "control" ? "the control is closer here" : "they are equally close"}.</p>`;
     }
+    const verdict = closer(r);
+    const summary = verdict === "fitted" ? "The fitted weights are closer." : verdict === "control" ? "The unweighted control is closer." : "The predictions are equally close.";
+    app.querySelector("#bench-status")!.textContent = announce
+      ? `${gameName(r.game)}, ${prefs.model}. ${summary}${prefs.compare === "game" ? ` Comparing with ${gameName(prefs.other)}.` : ""}`
+      : "";
     writePrefs(PREFS_KEY, prefs);
   };
 
-  app.querySelector("#games")!.addEventListener("change", (e) => { prefs.game = (e.target as HTMLInputElement).value; update(); });
-  app.querySelector("#compare")!.addEventListener("change", (e) => { prefs.compare = (e.target as HTMLInputElement).value; update(); });
-  modelSel.addEventListener("change", () => { prefs.model = modelSel.value; update(); });
-  otherSel.addEventListener("change", () => { prefs.other = otherSel.value; update(); });
+  app.querySelector("#games")!.addEventListener("change", (e) => { prefs.game = (e.target as HTMLInputElement).value; playback.pause(); update(true); });
+  app.querySelector("#compare")!.addEventListener("change", (e) => { prefs.compare = (e.target as HTMLInputElement).value; playback.pause(); update(true); });
+  modelSel.addEventListener("change", () => { prefs.model = modelSel.value; playback.pause(); update(true); });
+  otherSel.addEventListener("change", () => { prefs.other = otherSel.value; playback.pause(); update(true); });
 
   const playback = new Playback(data.games.length, 1200, (i) => { prefs.game = data.games[i].id; update(); }, (s) => {
     playState.textContent = s;
