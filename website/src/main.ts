@@ -109,14 +109,14 @@ function render(data: Data): void {
   <section class="hero" aria-labelledby="q">
     <div class="hero-text">
       <h1 id="q">Do game weights predict a held-out model?</h1>
-      <p class="lede">lmgame-Bench fits game rankings from benchmark skills. We leave one model out, then compare its predicted rank with an unweighted control.</p>
-      <section class="opening-result" aria-labelledby="opening-result-title">
-        <h2 id="opening-result-title">The held-out check: no useful gain</h2>
+      <p class="lede">Across eight held-out models and five games, fitted game weights missed by <strong>0.161 ranks more</strong> on average than an unweighted baseline. The difference stayed within the preset half-rank tie margin.</p>
+      <p class="opening-actions"><a class="button" href="#bench">Compare saved rank predictions</a><a href="#study">Read the full result</a></p>
+      <details class="opening-result">
+        <summary>See the interval and how the fits differ</summary>
         <p>${claim(data, "C1")}</p>
         <p class="note">${claim(data, "C2")}</p>
-      </section>
-      <p class="note">The paper fits rankings to all eight models. This study holds each model out in turn. <a href="#paper">See which released baseline values differed in our replay</a>.</p>
-      <p class="opening-actions"><a class="button" href="#bench">Compare the predictions</a><a href="#study">Read the full result</a></p>
+        <p class="note">The paper fits all eight models together. Here, we hold each model out in turn. <a href="#paper">See the baseline replay</a>.</p>
+      </details>
     </div>
     <figure class="card saved" aria-labelledby="saved-cap">
       <figcaption id="saved-cap"><span class="label">One saved held-out cell</span> ${esc(gameName(saved.game))}, held-out model <span class="mono">${esc(saved.model)}</span></figcaption>
@@ -155,7 +155,7 @@ function render(data: Data): void {
     <p class="note">${claim(data, "C5")} Shaded band: the preregistered equivalence margin. Right of zero means the unweighted control missed by less.</p>
   </section>
 
-  <section class="card bench" id="bench" aria-labelledby="bench-h">
+  <section class="card bench" id="bench" tabindex="-1" aria-labelledby="bench-h">
     <h2 id="bench-h">Cell bench: one held-out game and model at a time</h2>
     <div class="controls">
       <fieldset><legend>Game</legend><div class="seg" id="games">${data.games.map((g) => `<label><input type="radio" name="game" value="${g.id}" data-game="${g.id}"><span>${esc(g.name)}</span></label>`).join("")}</div></fieldset>
